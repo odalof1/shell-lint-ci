@@ -1,0 +1,3 @@
+# Settings for bin/lint-shell.
+paths: bin lib
+severity: error
