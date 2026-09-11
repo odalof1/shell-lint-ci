@@ -1,3 +1,5 @@
 # Settings for bin/lint-shell.
-paths: bin lib
+# Paths are relative to the repository root.
+paths: bin lib tests
+exclude: vendor .git
 severity: error
